@@ -18,6 +18,8 @@
   "unpkg": "dist/index.js",
   "sideEffects": false,
   "scripts": {
+    "dev": "vite",
+    "generate": "esno build/generate.ts",
     "build": "esno build/generate.ts && esno build/build.ts && vue-tsc --declaration --emitDeclarationOnly"
   },
   "peerDependencies": {
@@ -44,5 +46,7 @@
     "vue": "^3.2.23",
     "vue-tsc": "^0.29.8"
   },
-  "dependencies": {}
+  "dependencies": {
+    "@types/svgo": "^2.6.1"
+  }
 }

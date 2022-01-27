@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>疼痛</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+ 
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="99.6793714%" id="linearGradient-2">
+            <stop stop-color="#F0A02B" offset="0%"></stop>
+            <stop stop-color="#F1D157" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+               <circle id="椭圆形-copy-8备份-9" fill="url(#linearGradient-2)" fill-rule="nonzero" cx="16" cy="16" r="16"></circle>
+                <g id="编组-10" transform="translate(8.000000, 8.000000)">
+                    <path d="M8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 Z M5,4 C3.8954305,4 3,4.8954305 3,6 C3,7.1045695 3.8954305,8 5,8 C6.1045695,8 7,7.1045695 7,6 C7,4.8954305 6.1045695,4 5,4 Z M11,4 C9.8954305,4 9,4.8954305 9,6 C9,7.1045695 9.8954305,8 11,8 C12.1045695,8 13,7.1045695 13,6 C13,4.8954305 12.1045695,4 11,4 Z" id="形状结合" fill="#FFFFFF"></path>
+                    <path d="M12.5300525,10.4464924 C10.9341371,12.1641715 9.14714555,12.1033353 7.83076006,11.6193937" id="路径-4备份-2" stroke="#F1C64D" stroke-linecap="round" transform="translate(10.180406, 11.180406) scale(-1, -1) rotate(45.000000) translate(-10.180406, -11.180406) "></path>
+                    <path d="M8.53005252,10.4464924 C6.93413705,12.1641715 5.14714555,12.1033353 3.83076006,11.6193937" id="路径-4备份-2" stroke="#F1C64D" stroke-linecap="round" transform="translate(6.180406, 11.180406) scale(1, -1) rotate(45.000000) translate(-6.180406, -11.180406) "></path>
+        </g>
+    </g>
+</svg>

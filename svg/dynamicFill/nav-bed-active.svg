@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="26px" height="28px" viewBox="0 0 26 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>床位-选中</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="80.5741737%" y1="0%" x2="23.1846451%" y2="81.4182836%" id="linearGradient-1">
+            <stop stop-color="#218AFF" offset="0%"></stop>
+            <stop stop-color="#6C3FFE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-27备份" transform="translate(-15.000000, -376.000000)" fill="url(#linearGradient-1)" fill-rule="nonzero">
+            <g id="编组-2">
+                <g id="床位-选中" transform="translate(15.000000, 376.444444)">
+                    <g id="床位异动">
+                        <path d="M1.66128533,0 C2.57878789,-1.68542485e-16 3.32257066,0.743782778 3.32257066,1.66128533 L3.322,16 L22.148,16 L22.1481481,7.66128533 C22.1481481,6.74378278 22.8919309,6 23.8094335,6 C24.726936,6 25.4707188,6.74378278 25.4707188,7.66128533 L25.4707188,27 L22.1481481,27 L22.148,23 L3.322,23 L3.32257066,27 L1.26565425e-14,27 L1.26565425e-14,1.66128533 C1.25441808e-14,0.743782778 0.743782778,1.68542485e-16 1.66128533,0 Z M20.0525248,6 C20.6048095,6 21.0525248,6.44771525 21.0525248,7 L21.0525248,14 C21.0525248,14.5522847 20.6048095,15 20.0525248,15 L5.33517003,15 C4.78288528,15 4.33517003,14.5522847 4.33517003,14 L4.33517003,7 C4.33517003,6.44771525 4.78288528,6 5.33517003,6 L20.0525248,6 Z" id="形状结合"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

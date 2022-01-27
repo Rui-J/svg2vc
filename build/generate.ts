@@ -11,7 +11,7 @@ import { svgo } from './svgo'
 
 const getSvgFiles = async () => {
   const rootPath = path.resolve(__dirname, '../svg')
-  return glob('*.svg', { cwd: rootPath, absolute: true })
+  return glob('**.svg', { cwd: rootPath, absolute: true })
 }
 
 const getName = (file: string) => {
@@ -31,7 +31,10 @@ const formatCode = (code: string, parser: BuiltInParserName = 'typescript') =>
   })
 
 const transformToVueComponent = async (file: string) => {
-  const content = await svgo(await readFile(file, 'utf-8'))
+  const content = await svgo(
+    await readFile(file, 'utf-8'),
+    file.includes('dynamicFill')
+  )
   const { filename, componentName } = getName(file)
   const vue = formatCode(
     `
@@ -42,6 +45,7 @@ ${content}
   import { defineComponent } from 'vue'
   export default defineComponent({
     name: "${componentName}",
+    props:['color']
   })
 </script>`,
     'vue'
@@ -49,7 +53,18 @@ ${content}
   console.log(pathSrc)
   writeFile(path.resolve(pathSrc, `${filename}.vue`), vue, 'utf-8')
 }
-
+const generateSvgImgEntry = async (files: string[]) => {
+  const code = formatCode(
+    files
+      .map((file) => {
+        const { componentName } = getName(file)
+        const pathname = file.split('/svg/')[1]
+        return `export { default as ${componentName} } from '/svg/${pathname}'`
+      })
+      .join('\n')
+  )
+  await writeFile(path.resolve(pathSrc, 'svgImg.ts'), code, 'utf-8')
+}
 const generateEntry = async (files: string[]) => {
   const code = formatCode(
     files
@@ -66,7 +81,8 @@ const generateEntry = async (files: string[]) => {
   console.info(chalk.blue('generating vue components'))
   await emptyDir(pathSrc)
   const files = await getSvgFiles()
-  console.info(chalk.blue('generating vue files'))
+  generateSvgImgEntry(files)
+  console.info(chalk.blue('generating vue files'), files)
   await Promise.all(files.map((file) => transformToVueComponent(file)))
   console.info(chalk.blue('generating entry file'))
   await generateEntry(files)

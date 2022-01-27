@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>形状</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#5286F7" offset="0%"></stop>
+            <stop stop-color="#5150E0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path fill="url(#linearGradient-1)" d="M8,0 C3.58588235,0 0,3.58588235 0,8 C0,12.4141176 3.58588235,16 8,16 C12.4141176,16 16,12.4141176 16,8 C16,3.58588235 12.4141176,0 8,0 Z M11.3035294,9.28 L7.43529412,9.28 L7.43529412,3.65176471 C7.43529412,3.34117647 7.68941176,3.08705882 8,3.08705882 C8.31058824,3.08705882 8.56470588,3.34117647 8.56470588,3.65176471 L8.56470588,8.15058824 L11.3035294,8.15058824 C11.6141176,8.15058824 11.8682353,8.40470588 11.8682353,8.71529412 C11.8682353,9.02588235 11.6141176,9.28 11.3035294,9.28 Z" id="形状"></path>
+    </g>
+</svg>

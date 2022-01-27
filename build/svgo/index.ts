@@ -1,47 +1,40 @@
-import { optimize } from 'svgo'
+import { optimize, OptimizedSvg, Plugin } from 'svgo'
 
-export const option = {
-  floatPrecision: 2,
-  plugins: [
-    { cleanupAttrs: true },
-    { removeDoctype: true },
-    { removeXMLProcInst: true },
-    { removeXMLNS: true },
-    { removeComments: true },
-    { removeMetadata: true },
-    { removeTitle: true },
-    { removeDesc: true },
-    { removeUselessDefs: true },
-    { removeEditorsNSData: true },
-    { removeEmptyAttrs: true },
-    { removeHiddenElems: true },
-    { removeEmptyText: true },
-    { removeEmptyContainers: true },
-    { removeViewBox: false },
-    { cleanupEnableBackground: true },
-    { convertStyleToAttrs: true },
-    { convertColors: true },
-    { convertPathData: true },
-    { convertTransform: true },
-    { removeUnknownsAndDefaults: true },
-    { removeNonInheritableGroupAttrs: true },
-    { removeUselessStrokeAndFill: true },
-    { removeUnusedNS: true },
-    { cleanupIDs: true },
-    { cleanupNumericValues: true },
-    { moveElemsAttrsToGroup: true },
-    { moveGroupAttrsToElems: true },
-    { collapseGroups: true },
-    { removeRasterImages: false },
-    { mergePaths: true },
-    { convertShapeToPath: true },
-    { sortAttrs: true },
-    { removeDimensions: true },
-    { removeAttrs: { attrs: ['class', 'fill'] } },
-  ],
+const plugins: Plugin[] = [
+  {
+    name: 'preset-default',
+    params: {
+      overrides: {
+        removeViewBox: false,
+      },
+    },
+  },
+  'removeXMLNS',
+  'convertStyleToAttrs',
+  'removeDimensions',
+  'sortAttrs',
+  'convertShapeToPath',
+  { name: 'removeAttrs', params: { attrs: ['class'] } },
+]
+const dynamicFillPlugin: Plugin = {
+  name: 'dynamicFill',
+  type: 'perItem', // 'perItem', 'perItemReverse' or 'full'
+  fn: (ast) => {
+    if (
+      ast.attributes &&
+      ast.attributes.fill &&
+      ast.attributes.fill !== 'none'
+    ) {
+      ast.attributes[':fill'] = "color||'currentColor'"
+      delete ast.attributes.fill
+    }
+  },
 }
-
-export const svgo = async (file) => {
-  const { data } = await optimize(file, option)
-  return data
+export const svgo = async (file: string, dynamicFill: boolean) => {
+  let _plugins = plugins
+  if (dynamicFill) {
+    _plugins = [dynamicFillPlugin, ...plugins]
+  }
+  const svg = await optimize(file, { plugins: _plugins })
+  return (svg as OptimizedSvg).data || ''
 }
