@@ -1,7 +1,13 @@
 <template>
   <svg viewBox="0 0 32 32">
     <g fill="none" fill-rule="evenodd">
-      <circle :fill="color || 'currentColor'" cx="16" cy="16" r="16" />
+      <circle
+        cx="16"
+        cy="16"
+        r="16"
+        fill-rule="nonzero"
+        :fill="color || 'currentColor'"
+      />
       <path
         stroke="#FFF"
         stroke-linecap="round"

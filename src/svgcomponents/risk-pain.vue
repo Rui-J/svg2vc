@@ -1,10 +1,22 @@
 <template>
   <svg viewBox="0 0 32 32">
+    <defs>
+      <linearGradient x1="50%" x2="50%" y1="0%" y2="99.679%">
+        <stop offset="0%" stop-color="#F0A02B" />
+        <stop offset="100%" stop-color="#F1D157" />
+      </linearGradient>
+    </defs>
     <g fill="none" fill-rule="evenodd">
-      <circle :fill="color || 'currentColor'" cx="16" cy="16" r="16" />
-      <path
+      <circle
+        cx="16"
+        cy="16"
+        r="16"
+        fill-rule="nonzero"
         :fill="color || 'currentColor'"
+      />
+      <path
         d="M16 8a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm-3 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm6 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"
+        :fill="color || 'currentColor'"
       />
       <path
         stroke="#F1C64D"

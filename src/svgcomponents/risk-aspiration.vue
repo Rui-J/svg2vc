@@ -1,8 +1,14 @@
 <template>
   <svg viewBox="0 0 32 32">
-    <g fill="none" fill-rule="evenodd">
-      <circle :fill="color || 'currentColor'" cx="16" cy="16" r="16" />
-      <g :fill="color || 'currentColor'" fill-rule="nonzero">
+    <defs>
+      <linearGradient x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#2BF0AE" />
+        <stop offset="100%" stop-color="#57BEF1" />
+      </linearGradient>
+    </defs>
+    <g fill="none" fill-rule="nonzero">
+      <circle cx="16" cy="16" r="16" :fill="color || 'currentColor'" />
+      <g :fill="color || 'currentColor'">
         <path
           d="M13.21 19H9.086a.82.82 0 0 1 .02.455 2.186 2.186 0 0 0-.04 1.213c.203.69 2.823.285 2.823.285 1.07-.365.323 4.047.323 4.047H14v-5.2a.804.804 0 0 0-.79-.8Z"
         />

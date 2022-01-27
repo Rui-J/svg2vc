@@ -33,7 +33,13 @@ const dynamicFillPlugin: Plugin = {
 export const svgo = async (file: string, dynamicFill: boolean) => {
   let _plugins = plugins
   if (dynamicFill) {
-    _plugins = [dynamicFillPlugin, ...plugins]
+    _plugins = [
+      ...plugins,
+      dynamicFillPlugin,
+      // 清掉 未使用的defs
+      'cleanupIDs',
+      'removeUselessDefs',
+    ]
   }
   const svg = await optimize(file, { plugins: _plugins })
   return (svg as OptimizedSvg).data || ''

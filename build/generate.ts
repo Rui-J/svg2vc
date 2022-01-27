@@ -82,7 +82,7 @@ const generateEntry = async (files: string[]) => {
   await emptyDir(pathSrc)
   const files = await getSvgFiles()
   generateSvgImgEntry(files)
-  console.info(chalk.blue('generating vue files'), files)
+  console.info(chalk.blue('generating vue files'))
   await Promise.all(files.map((file) => transformToVueComponent(file)))
   console.info(chalk.blue('generating entry file'))
   await generateEntry(files)
