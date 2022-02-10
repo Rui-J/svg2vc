@@ -30,7 +30,7 @@
           :key="index"
         >
           <img class="svg-item-icon" :src="item" alt="" />
-          <p class="svg-item-name"></p>
+          <p class="svg-item-name">{{svgComs[index].name}}</p>
         </div>
       </div>
     </div>

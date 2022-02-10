@@ -1,10 +1,6 @@
 <template>
   <svg viewBox="0 0 34 34">
     <defs>
-      <linearGradient x1="84.356%" x2="19.868%" y1="0%" y2="81.418%">
-        <stop offset="0%" stop-color="#B6B0FD" />
-        <stop offset="100%" stop-color="#969BFF" />
-      </linearGradient>
       <filter
         id="b"
         width="135%"

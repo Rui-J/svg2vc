@@ -1,11 +1,5 @@
 <template>
   <svg viewBox="0 0 16 18">
-    <defs>
-      <linearGradient x1="50%" x2="50%" y1="0%" y2="100%">
-        <stop offset="0%" stop-color="#5286F7" />
-        <stop offset="100%" stop-color="#5150E0" />
-      </linearGradient>
-    </defs>
     <g fill="none" fill-rule="evenodd">
       <path
         d="M13.999 0a2 2 0 0 1 2 2v8.224a5.452 5.452 0 0 0-4.14-1.877c-2.977 0-5.39 2.336-5.39 5.217 0 1.872 1.018 3.514 2.548 4.434H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h11.999Z"

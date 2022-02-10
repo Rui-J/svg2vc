@@ -1,15 +1,5 @@
 <template>
   <svg viewBox="0 0 12 17">
-    <defs>
-      <linearGradient x1="50%" x2="50%" y1="2.061%" y2="99.181%">
-        <stop offset="0%" stop-color="#F87F41" />
-        <stop offset="100%" stop-color="#D72D2D" />
-      </linearGradient>
-      <linearGradient x1="50%" x2="50%" y1="2.061%" y2="99.181%">
-        <stop offset="0%" stop-color="#F87F41" />
-        <stop offset="100%" stop-color="#D72D2D" />
-      </linearGradient>
-    </defs>
     <g fill="none" fill-rule="evenodd">
       <path
         d="M6 .421c4 4.844 6 8.37 6 10.579a6 6 0 1 1-12 0C0 8.79 2 5.265 6 .421Zm0 10.785c-1.92-1.035-4-2.096-4 0S3.791 15 6 15s4-1.698 4-3.794-2.07 1.039-4 0Z"

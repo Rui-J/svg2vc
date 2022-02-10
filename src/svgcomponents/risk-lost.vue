@@ -1,11 +1,5 @@
 <template>
   <svg viewBox="0 0 32 32">
-    <defs>
-      <linearGradient x1="50%" x2="50%" y1=".128%" y2="100%">
-        <stop offset=".043%" stop-color="#432BF0" />
-        <stop offset="100%" stop-color="#8B57F1" />
-      </linearGradient>
-    </defs>
     <g fill="none" fill-rule="nonzero">
       <circle cx="16" cy="16" r="16" :fill="color || 'currentColor'" />
       <path
