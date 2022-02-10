@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="38px" viewBox="0 0 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>减小字号</title>
+    <desc>Created with Sketch.</desc>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="004-二级页-卡片列表-余额" transform="translate(0.000000, -1.000000)" fill="#2E29EC">
+            <text id="A" font-size="28" >
+                <tspan x="8" y="32">A</tspan>
+            </text>
+            <path d="M24.656772,14.9322479 L29.3366746,10.1841038 C29.587959,9.92915527 29.5911166,9.52499261 29.3437404,9.28136819 C29.0963381,9.03776984 28.6920833,9.04696041 28.4407989,9.30190892 L23.7608963,14.0500531 C23.509612,14.3050016 23.5064544,14.7091643 23.7538306,14.9527887 C24.0012328,15.196387 24.4054876,15.1871965 24.656772,14.9322479 Z" id="形状结合"  transform="translate(26.548785, 12.117078) rotate(45.000000) translate(-26.548785, -12.117078) "></path>
+        </g>
+    </g>
+</svg>

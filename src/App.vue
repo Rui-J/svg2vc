@@ -75,6 +75,7 @@ const active = ref('component')
   width: 80px;
   height: 80px;
   color: #666;
+  user-select: none;
 }
 .svg-item-name {
   height: 20px;
