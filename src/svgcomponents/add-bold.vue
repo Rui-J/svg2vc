@@ -3,9 +3,9 @@
     <g
       fill="none"
       fill-rule="evenodd"
-      stroke="#2E29EC"
       stroke-linecap="round"
-      stroke-width="8"
+      stroke-width="6"
+      :stroke="color || 'currentColor'"
     >
       <path d="M4 16h24M16 4v24" />
     </g>

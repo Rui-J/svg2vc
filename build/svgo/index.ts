@@ -28,6 +28,15 @@ const dynamicFillPlugin: Plugin = {
       ast.attributes[':fill'] = "color||'currentColor'"
       delete ast.attributes.fill
     }
+
+    if (
+      ast.attributes &&
+      ast.attributes.stroke  &&
+      ast.attributes.stroke !== 'none'
+    ) {
+      ast.attributes[':stroke'] = "color||'currentColor'"
+      delete ast.attributes.stroke
+    }
   },
 }
 export const svgo = async (file: string, dynamicFill: boolean) => {

@@ -13,14 +13,14 @@
         :fill="color || 'currentColor'"
       />
       <path
-        stroke="#F1C64D"
         stroke-linecap="round"
         d="M16 18.038c2.343-.086 3.564 1.22 4.152 2.493"
+        :stroke="color || 'currentColor'"
       />
       <path
-        stroke="#F1C64D"
         stroke-linecap="round"
         d="M16.36 18.038c-2.342-.086-3.563 1.22-4.151 2.493"
+        :stroke="color || 'currentColor'"
       />
     </g>
   </svg>
