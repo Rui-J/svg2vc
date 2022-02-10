@@ -13,7 +13,7 @@
         stroke-linejoin="round"
         stroke-width="2"
         d="M15.5 8.652v8.768l5 5.232"
-        :stroke="color || 'currentColor'"
+        stroke="#FFF"
       />
     </g>
   </svg>
