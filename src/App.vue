@@ -40,7 +40,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import * as svgComs from './svgcomponents'
-import * as svgImgs from './svgcomponents/svgImg'
+import * as svgImgs from '../svg/svgImg'
 const active = ref('component')
 console.log(svgComs,svgImgs)
 </script>

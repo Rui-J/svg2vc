@@ -5,7 +5,7 @@ import camelcase from 'camelcase'
 import glob from 'fast-glob'
 import { format } from 'prettier'
 import chalk from 'chalk'
-import { pathSrc } from './paths'
+import { pathSrc, pathSvg } from './paths'
 import type { BuiltInParserName } from 'prettier'
 import { svgo } from './svgo'
 
@@ -50,7 +50,6 @@ ${content}
 </script>`,
     'vue'
   )
-  console.log(pathSrc)
   writeFile(path.resolve(pathSrc, `${filename}.vue`), vue, 'utf-8')
 }
 const generateSvgImgEntry = async (files: string[]) => {
@@ -59,11 +58,13 @@ const generateSvgImgEntry = async (files: string[]) => {
       .map((file) => {
         const { componentName } = getName(file)
         const pathname = file.split('/svg/')[1]
-        return `export { default as ${componentName} } from '/svg/${pathname}'`
+        return `export { default as ${componentName} } from './${pathname}'`
       })
       .join('\n')
   )
-  await writeFile(path.resolve(pathSrc, 'svgImg.ts'), code, 'utf-8')
+  console.log(path.resolve(pathSvg, './svgImg.ts'))
+  await writeFile(path.resolve(pathSvg, './svgImg.ts'), code, 'utf-8')
+
 }
 const generateEntry = async (files: string[]) => {
   const code = formatCode(
