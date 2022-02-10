@@ -18,7 +18,7 @@
     </div>
     <div class="tab-body">
       <div class="svg-list" v-show="active === 'component'">
-        <div class="svg-item" v-for="(item, index) in svgComs" :key="index">
+        <div class="svg-item" v-for="(item, key) in svgComs" :key="key">
           <component class="svg-item-icon" :is="item"></component>
           <p class="svg-item-name">{{ item.name }}</p>
         </div>
@@ -26,11 +26,11 @@
       <div class="svg-list" v-show="active === 'img'">
         <div
           class="svg-item svg-item-img"
-          v-for="(item, index) in svgImgs"
-          :key="index"
+          v-for="(item, key) in svgImgs"
+          :key="key"
         >
           <img class="svg-item-icon" :src="item" alt="" />
-          <p class="svg-item-name">{{svgComs[index].name}}</p>
+          <p class="svg-item-name">{{ svgComs[key].name }}</p>
         </div>
       </div>
     </div>
@@ -42,6 +42,7 @@ import { ref } from 'vue'
 import * as svgComs from './svgcomponents'
 import * as svgImgs from './svgcomponents/svgImg'
 const active = ref('component')
+console.log(svgComs,svgImgs)
 </script>
 
 <style>
@@ -67,9 +68,7 @@ const active = ref('component')
   flex-direction: column;
   justify-content: center;
   align-items: center;
-}
-.svg-item-img {
-  background: #ccc;
+  background: #ddd;
 }
 .svg-item-icon {
   width: 80px;

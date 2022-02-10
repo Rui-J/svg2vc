@@ -19,7 +19,7 @@
         x="6.5"
         y="23.5"
         rx=".5"
-        :stroke="color || 'currentColor'"
+        fill="#FFFFFF"
       />
     </g>
   </svg>
