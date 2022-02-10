@@ -11,7 +11,7 @@
       <path
         fill-rule="nonzero"
         d="M7 12h18v6H7zM7 10h18v1H7zM7 18h2v5H7zM15 18h2v5h-2zM22 18h2v5h-2z"
-        :fill="color || 'currentColor'"
+        fill="#FFFFFF"
       />
       <circle
         cx="16"

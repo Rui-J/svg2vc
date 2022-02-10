@@ -10,7 +10,7 @@
       />
       <path
         d="M16 8a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm-3 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm6 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"
-        :fill="color || 'currentColor'"
+        fill="#FFFFFF"
       />
       <path
         stroke-linecap="round"

@@ -2,7 +2,7 @@
   <svg viewBox="0 0 32 32">
     <g fill="none" fill-rule="nonzero">
       <circle cx="16" cy="16" r="16" :fill="color || 'currentColor'" />
-      <g :fill="color || 'currentColor'">
+      <g fill="#FFFFFF">
         <path
           d="M13.21 19H9.086a.82.82 0 0 1 .02.455 2.186 2.186 0 0 0-.04 1.213c.203.69 2.823.285 2.823.285 1.07-.365.323 4.047.323 4.047H14v-5.2a.804.804 0 0 0-.79-.8Z"
         />
