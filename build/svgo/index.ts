@@ -31,7 +31,7 @@ const dynamicFillPlugin: Plugin = {
 
     if (
       ast.attributes &&
-      ast.attributes.stroke  &&
+      ast.attributes.stroke &&
       ast.attributes.stroke !== 'none'
     ) {
       ast.attributes[':stroke'] = "color||'currentColor'"
@@ -39,16 +39,27 @@ const dynamicFillPlugin: Plugin = {
     }
   },
 }
-export const svgo = async (file: string, dynamicFill: boolean) => {
-  let _plugins = plugins
+export const svgo = async (
+  file: string,
+  idPrefix: string,
+  dynamicFill: boolean
+) => {
+  let _plugins: Plugin[] = [
+    ...plugins,
+    {
+      name: 'cleanupIDs',
+      params: {
+        prefix: `${idPrefix}-`,
+      },
+    },
+  ]
   if (dynamicFill) {
-    _plugins = [
-      ...plugins,
+    _plugins.push(
       dynamicFillPlugin,
       // 清掉 未使用的defs
       'cleanupIDs',
-      'removeUselessDefs',
-    ]
+      'removeUselessDefs'
+    )
   }
   const svg = await optimize(file, { plugins: _plugins })
   return (svg as OptimizedSvg).data || ''

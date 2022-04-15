@@ -30,11 +30,12 @@ const formatCode = (code: string, parser: BuiltInParserName = 'typescript') =>
   })
 
 const transformToVueComponent = async (file: string) => {
+  const { filename, componentName } = getName(file)
   const content = await svgo(
     await readFile(file, 'utf-8'),
+    filename,
     file.includes('dynamicFill')
   )
-  const { filename, componentName } = getName(file)
   const vue = formatCode(
     `
       <template>
