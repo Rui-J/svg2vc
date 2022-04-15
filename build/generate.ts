@@ -1,21 +1,20 @@
 import path from 'path'
-import { readFile, writeFile } from 'fs/promises'
+import { readFile, writeFile, copyFile } from 'fs/promises'
 import { emptyDir } from 'fs-extra'
 import camelcase from 'camelcase'
 import glob from 'fast-glob'
 import { format } from 'prettier'
 import chalk from 'chalk'
-import { pathSrc, pathSvg } from './paths'
+import { pathComp, pathSvgDone, pathSvgWait } from './paths'
 import type { BuiltInParserName } from 'prettier'
 import { svgo } from './svgo'
 
-const getSvgFiles = async () => {
-  const rootPath = path.resolve(__dirname, '../svg')
-  return glob('**.svg', { cwd: rootPath, absolute: true })
+const getWaitSvgFiles = async () => {
+  return glob('**.svg', { cwd: pathSvgWait, absolute: true })
 }
 
 const getName = (file: string) => {
-  const filename = path.basename(file).replace('.svg', '')
+  const filename = path.basename(file).split('.')[0]
   const componentName = camelcase(filename, { pascalCase: true })
   return {
     filename,
@@ -38,35 +37,23 @@ const transformToVueComponent = async (file: string) => {
   const { filename, componentName } = getName(file)
   const vue = formatCode(
     `
-<template>
-${content}
-</template>
-<script lang="ts">
-  import { defineComponent } from 'vue'
-  export default defineComponent({
-    name: "${componentName}",
-    props:['color']
-  })
-</script>`,
+      <template>
+      ${content}
+      </template>
+      <script lang="ts">
+        import { defineComponent } from 'vue'
+        export default defineComponent({
+          name: "${componentName}",
+          props:['color']
+        })
+      </script>`,
     'vue'
   )
-  writeFile(path.resolve(pathSrc, `${filename}.vue`), vue, 'utf-8')
+  writeFile(path.resolve(pathComp, `${filename}.vue`), vue, 'utf-8')
 }
-const generateSvgImgEntry = async (files: string[]) => {
-  const code = formatCode(
-    files
-      .map((file) => {
-        const { componentName } = getName(file)
-        const pathname = file.split('/svg/')[1]
-        return `export { default as ${componentName} } from './${pathname}'`
-      })
-      .join('\n')
-  )
-  console.log(path.resolve(pathSvg, './svgImg.ts'))
-  await writeFile(path.resolve(pathSvg, './svgImg.ts'), code, 'utf-8')
 
-}
-const generateEntry = async (files: string[]) => {
+const generateCompEntry = async () => {
+  const files = await glob('**.vue', { cwd: pathComp, absolute: true })
   const code = formatCode(
     files
       .map((file) => {
@@ -75,16 +62,46 @@ const generateEntry = async (files: string[]) => {
       })
       .join('\n')
   )
-  await writeFile(path.resolve(pathSrc, 'index.ts'), code, 'utf-8')
+  await writeFile(path.resolve(pathComp, 'index.ts'), code, 'utf-8')
 }
 
+const cutSvg = async (files: string[]) => {
+  await Promise.all(
+    files.map((file) => {
+      const name = path.basename(file)
+      return copyFile(file, path.resolve(pathSvgDone, name))
+    })
+  )
+  return Promise.all([
+    emptyDir(path.resolve(pathSvgWait, 'dynamicFill')),
+    emptyDir(path.resolve(pathSvgWait, 'other')),
+  ])
+}
+const generateSvgEntry = async () => {
+  const files = await glob('**.svg', { cwd: pathSvgDone, absolute: true })
+  const code = formatCode(
+    files
+      .map((file) => {
+        const { filename, componentName } = getName(file)
+        return `export { default as ${componentName} } from './${filename}.svg'`
+      })
+      .join('\n')
+  )
+  await writeFile(path.resolve(pathSvgDone, 'index.ts'), code, 'utf-8')
+}
 ;(async () => {
   console.info(chalk.blue('generating vue components'))
-  await emptyDir(pathSrc)
-  const files = await getSvgFiles()
-  generateSvgImgEntry(files)
+  const files = await getWaitSvgFiles()
   console.info(chalk.blue('generating vue files'))
   await Promise.all(files.map((file) => transformToVueComponent(file)))
-  console.info(chalk.blue('generating entry file'))
-  await generateEntry(files)
+  console.info(chalk.blue('generating vue entry file'))
+  generateCompEntry()
+  console.info(chalk.blue('cut svg files'))
+  await cutSvg(files)
+  console.info(chalk.blue('generating svg entry file'))
+  generateSvgEntry()
 })()
+// 1.读取待转换svg文件夹
+// 2.转换成.vue
+// 3.将转换完成的文件剪切到转换完成文件夹
+// 4.转换结束后根据结果文件夹中文件生成index文件
