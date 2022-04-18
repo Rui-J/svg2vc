@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="38px" viewBox="0 0 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>时间</title>
+    <defs>
+        <path d="M1862,99 C1869.73199,99 1876,105.268014 1876,113 C1876,120.731986 1869.73199,127 1862,127 C1854.26801,127 1848,120.731986 1848,113 C1848,105.268014 1854.26801,99 1862,99 Z M1861.5625,105.570832 C1861.01022,105.570832 1860.5625,106.018548 1860.5625,106.570832 L1860.5625,114.242499 C1860.5625,114.499856 1860.66172,114.747305 1860.83952,114.933369 L1865.21452,119.511702 C1865.59608,119.910993 1866.22908,119.925368 1866.62837,119.543811 C1867.02766,119.162255 1867.04204,118.529253 1866.66048,118.129962 L1862.5625,113.841525 L1862.5625,106.570832 C1862.5625,106.018548 1862.11478,105.570832 1861.5625,105.570832 Z" id="path-1"></path>
+        <filter x="-32.1%" y="-21.4%" width="164.3%" height="164.3%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="3" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.0012235542   0 0 0 0 0.33611232   0 0 0 0 0.792131065  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="时间" transform="translate(-1843.000000, -97.000000)">
+            <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+            <use fill="#AFD0FF" fill-rule="evenodd" xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>
