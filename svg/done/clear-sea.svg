@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="43px" height="43px" viewBox="0 0 43 43" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>清除@1.5x</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#79B3FF" offset="0%"></stop>
+            <stop stop-color="#005EDE" offset="100%"></stop>
+        </linearGradient>
+        <path d="M0,0 L22,0 C33.045695,-2.02906125e-15 42,8.954305 42,20 L42,42 L42,42 L24,42 C10.745166,42 1.623249e-15,31.254834 0,18 L0,0 L0,0 Z" id="path-2"></path>
+        <filter x="-16.7%" y="-11.9%" width="133.3%" height="133.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.51372549   0 0 0 0 0.917647059  0 0 0 0.533368731 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-11.9%" y="-7.1%" width="123.8%" height="123.8%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="-2" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.033599265   0 0 0 0 0.312779291   0 0 0 0 0.687375276  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <path d="M6.02977649,3.70588235 L6.02977649,0 L13.3966384,0 L13.3966384,3.70588235 L18.9217849,3.70588235 L18.9217849,9.26470588 L0.504630042,9.26470588 L0.504630042,3.70588235 L13.3966384,3.70588235 L6.02977649,3.70588235 Z M15.2383539,22.2352941 L15.2383539,16.6764706 L13.3966384,16.6764706 L13.3966384,22.2352941 L10.6340652,22.2352941 L10.6340652,16.6764706 L8.79234971,16.6764706 L8.79234971,22.2352941 L6.02977649,22.2352941 L6.02977649,16.6764706 L4.18806101,16.6764706 L4.18806101,22.2352941 L0,22.2352941 L0.504630042,20.3175 L0.504630042,11.1176471 L18.9217849,11.1176471 L18.9217849,20.4268235 L19.4558824,22.2352941 L15.2383539,22.2352941 Z" id="path-5"></path>
+        <filter x="-36.0%" y="-22.5%" width="172.0%" height="163.0%" filterUnits="objectBoundingBox" id="filter-6">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.301474017   0 0 0 0 0.790524248  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="护理大屏---深色版浮窗备份" transform="translate(-1849.000000, -699.000000)">
+            <g id="清除" transform="translate(1850.000000, 699.000000)">
+                <g id="编组-4">
+                    <g id="矩形-copy-178备份" fill-rule="nonzero">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                        <use fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                        <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-2"></use>
+                    </g>
+                    <g id="形状" transform="translate(11.588235, 8.882353)">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                        <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-5"></use>
+                    </g>
+                </g>
+                <g id="编组-35备份-2" transform="translate(4.000000, 4.000000)" fill="#FFFFFF">
+                    <circle id="椭圆形" cx="1.5" cy="10.5" r="1.5"></circle>
+                    <rect id="矩形" x="1.36424205e-12" y="0" width="3" height="7" rx="1.5"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
