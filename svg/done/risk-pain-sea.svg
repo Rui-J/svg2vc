@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="35px" height="35px" viewBox="0 0 35 35" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>疼痛</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-601.000000, -88.000000)">
+            <g id="疼痛" transform="translate(605.000000, 92.000000)">
+                <rect id="矩形备份-38" stroke-opacity="0.2" stroke="#00BAE9" stroke-width="4" fill="#00BAE9" x="-2" y="-2" width="31" height="31" rx="8"></rect>
+                <g id="编组-10" transform="translate(6.000000, 5.000000)">
+                    <path d="M8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 Z M5,4 C3.8954305,4 3,4.8954305 3,6 C3,7.1045695 3.8954305,8 5,8 C6.1045695,8 7,7.1045695 7,6 C7,4.8954305 6.1045695,4 5,4 Z M11,4 C9.8954305,4 9,4.8954305 9,6 C9,7.1045695 9.8954305,8 11,8 C12.1045695,8 13,7.1045695 13,6 C13,4.8954305 12.1045695,4 11,4 Z" id="形状结合" fill="#FFFFFF" fill-rule="nonzero"></path>
+                    <path d="M12.5300522,10.4464917 C10.9341368,12.1641708 9.14714527,12.1033346 7.83075978,11.619393" id="路径-4备份-2" stroke="#00BAE9" stroke-linecap="round" transform="translate(10.180406, 11.180406) rotate(-135.000000) translate(-10.180406, -11.180406) "></path>
+                    <path d="M8.53005223,10.4464917 C6.93413676,12.1641708 5.14714526,12.1033346 3.83075977,11.619393" id="路径-4备份-2" stroke="#00BAE9" stroke-linecap="round" transform="translate(6.180406, 11.180406) scale(-1, 1) rotate(-135.000000) translate(-6.180406, -11.180406) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
