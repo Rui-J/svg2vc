@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="43px" height="43px" viewBox="0 0 43 43" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>上下</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#79B3FF" offset="0%"></stop>
+            <stop stop-color="#005EDE" offset="100%"></stop>
+        </linearGradient>
+        <path d="M0,0 L22,0 C33.045695,-2.02906125e-15 42,8.954305 42,20 L42,42 L42,42 L20,42 C8.954305,42 1.3527075e-15,33.045695 0,22 L0,0 L0,0 Z" id="path-2"></path>
+        <filter x="-16.7%" y="-11.9%" width="133.3%" height="133.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.51372549   0 0 0 0 0.917647059  0 0 0 0.533368731 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-11.9%" y="-7.1%" width="123.8%" height="123.8%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="-2" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.033599265   0 0 0 0 0.312779291   0 0 0 0 0.687375276  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <path d="M19.399539,25.3811551 C20.3266539,24.6085593 21.6733461,24.6085593 22.600461,25.3811551 L22.600461,25.3811551 L27.9602766,29.8476681 C28.5966919,30.3780142 28.682678,31.3238613 28.1523319,31.9602766 C27.6219858,32.5966919 26.6761387,32.682678 26.0397234,32.1523319 L26.0397234,32.1523319 L21,27.9525624 L15.9602766,32.1523319 C15.3238613,32.682678 14.3780142,32.5966919 13.8476681,31.9602766 C13.317322,31.3238613 13.4033081,30.3780142 14.0397234,29.8476681 L14.0397234,29.8476681 Z M28.1523319,11.34146929 C28.682678,11.97788464 28.5966919,12.92373169 27.9602766,13.45407781 L22.600461,17.9205908 C21.6733461,18.6931865 20.3266539,18.6931865 19.399539,17.9205908 L14.0397234,13.45407781 C13.4033081,12.92373169 13.317322,11.97788464 13.8476681,11.34146929 C14.3780142,10.70505395 15.3238613,10.61906785 15.9602766,11.14941397 L21,15.3491835 L26.0397234,11.14941397 C26.6761387,10.61906785 27.6219858,10.70505395 28.1523319,11.34146929 Z" id="path-5"></path>
+
+        <filter x="-46.7%" y="-23.0%" width="193.3%" height="164.5%" filterUnits="objectBoundingBox" id="filter-6">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.301474017   0 0 0 0 0.790524248  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-461.000000, -286.000000)">
+            <g id="上下" transform="translate(462.000000, 286.000000)">
+                <g id="编组-9备份-3">
+                    <g id="编组-6备份-2" fill-rule="nonzero">
+                        <g id="矩形-copy-178备份">
+                            <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                            <use fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                            <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-2"></use>
+                        </g>
+                    </g>
+                    <g id="形状结合">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                        <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-5"></use>
+                    </g>
+                </g>
+                <g id="编组-35备份-2" transform="translate(4.000000, 4.000000)" fill="#FFFFFF">
+                    <circle id="椭圆形" cx="1.5" cy="10.5" r="1.5"></circle>
+                    <rect id="矩形" x="1.36424205e-12" y="0" width="3" height="7" rx="1.5"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
