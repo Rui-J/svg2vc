@@ -58,7 +58,7 @@ console.log(svgComs,svgImgs)
   color: blue;
 }
 .svg-list {
-  padding: 50px;
+  padding: 48px;
   display: grid;
   grid-template: repeat(auto-fill, 110px) / repeat(auto-fill, 100px);
   gap: 30px;

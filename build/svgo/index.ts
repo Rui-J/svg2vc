@@ -44,22 +44,23 @@ export const svgo = async (
   idPrefix: string,
   dynamicFill: boolean
 ) => {
-  let _plugins: Plugin[] = [
-    ...plugins,
-    {
-      name: 'cleanupIDs',
-      params: {
-        prefix: `${idPrefix}-`,
-      },
+  let _plugins = [...plugins]
+  //简化id 添加前缀做隔离
+  const cleanupIDsPlugins: Plugin = {
+    name: 'cleanupIDs',
+    params: {
+      prefix: `${idPrefix}-`,
     },
-  ]
+  }
   if (dynamicFill) {
     _plugins.push(
       dynamicFillPlugin,
       // 清掉 未使用的defs
-      'cleanupIDs',
+      cleanupIDsPlugins,
       'removeUselessDefs'
     )
+  } else {
+    _plugins.push(cleanupIDsPlugins)
   }
   const svg = await optimize(file, { plugins: _plugins })
   return (svg as OptimizedSvg).data || ''
