@@ -1,26 +1,32 @@
 <template>
   <svg viewBox="0 0 32 32">
+    <defs>
+      <linearGradient id="risk-pain-a" x1="50%" x2="50%" y1="0%" y2="99.679%">
+        <stop offset="0%" stop-color="#F0A02B" />
+        <stop offset="100%" stop-color="#F1D157" />
+      </linearGradient>
+    </defs>
     <g fill="none" fill-rule="evenodd">
       <circle
         cx="16"
         cy="16"
         r="16"
+        fill="url(#risk-pain-a)"
         fill-rule="nonzero"
-        :fill="color || 'currentColor'"
       />
       <path
+        fill="#FFF"
         d="M16 8a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm-3 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm6 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"
-        fill="#FFFFFF"
       />
       <path
+        stroke="#F1C64D"
         stroke-linecap="round"
         d="M16 18.038c2.343-.086 3.564 1.22 4.152 2.493"
-        :stroke="color || 'currentColor'"
       />
       <path
+        stroke="#F1C64D"
         stroke-linecap="round"
         d="M16.36 18.038c-2.342-.086-3.563 1.22-4.151 2.493"
-        :stroke="color || 'currentColor'"
       />
     </g>
   </svg>
