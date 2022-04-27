@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="42px" viewBox="0 0 42 42" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>折叠@1.5x</title>
+    <defs>
+        <linearGradient x1="6.0446285%" y1="-3.28389361%" x2="94.370878%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#0662E0" offset="0%"></stop>
+            <stop stop-color="#0561E0" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-2" cx="15" cy="15" r="15"></circle>
+        <filter x="-36.7%" y="-30.0%" width="173.3%" height="173.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="2" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="3" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.0543489746   0 0 0 0 0.349513961   0 0 0 0 0.754921291  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74AFFE" offset="0%"></stop>
+            <stop stop-color="#015FDE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="护理大屏---深色版浮窗备份" transform="translate(-1810.000000, -656.000000)">
+            <g id="折叠" transform="translate(1816.000000, 660.000000)">
+                <g id="椭圆形">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                    <use stroke="url(#linearGradient-1)" stroke-width="2" fill="#C6DEFF" fill-rule="evenodd" xlink:href="#path-2"></use>
+                </g>
+                <path transform="scale(0.85) translate(-2967.000000, -1229.000000)  " d="M2976.23913,1251 L2992.76087,1251 C2993.44522,1251 2994,1251.67157 2994,1252.5 C2994,1253.2797 2993.50857,1253.92045 2992.88021,1253.99313 L2992.76087,1254 L2976.23913,1254 C2975.55478,1254 2975,1253.32843 2975,1252.5 C2975,1251.7203 2975.49143,1251.07955 2976.11979,1251.00687 L2976.23913,1251 L2992.76087,1251 Z M2976.25,1246 L2983.75,1246 C2984.44036,1246 2985,1246.67157 2985,1247.5 C2985,1248.2797 2984.50426,1248.92045 2983.87038,1248.99313 L2983.75,1249 L2976.25,1249 C2975.55964,1249 2975,1248.32843 2975,1247.5 C2975,1246.7203 2975.49574,1246.07955 2976.12962,1246.00687 L2976.25,1246 L2983.75,1246 Z M2991.51767,1236 L2991.6627,1236.0059 C2992.42634,1236.06833 2993.02357,1236.6187 2993.02357,1237.28842 L2993.02357,1237.28842 L2993.023,1243.461 L2993.88084,1242.38126 L2993.98376,1242.28641 C2994.48074,1241.87626 2995.19982,1241.92066 2995.64799,1242.41123 C2996.12816,1242.93685 2996.11551,1243.77563 2995.61972,1244.2847 L2995.61972,1244.2847 L2991.55495,1249 L2987.3879,1244.28438 L2987.29434,1244.17919 C2986.88769,1243.66932 2986.90046,1242.90581 2987.34471,1242.41123 L2987.34471,1242.41123 L2987.44392,1242.31205 C2987.92486,1241.88094 2988.64504,1241.89447 2989.11155,1242.36544 L2989.11155,1242.36544 L2990.011,1243.463 L2990.01178,1237.28842 L2990.01868,1237.16434 C2990.09165,1236.51098 2990.73492,1236 2991.51767,1236 L2991.51767,1236 Z M2976.25,1241 L2983.75,1241 C2984.44036,1241 2985,1241.67157 2985,1242.5 C2985,1243.2797 2984.50426,1243.92045 2983.87038,1243.99313 L2983.75,1244 L2976.25,1244 C2975.55964,1244 2975,1243.32843 2975,1242.5 C2975,1241.7203 2975.49574,1241.07955 2976.12962,1241.00687 L2976.25,1241 L2983.75,1241 Z M2976.25,1236 L2983.75,1236 C2984.44036,1236 2985,1236.67157 2985,1237.5 C2985,1238.2797 2984.50426,1238.92045 2983.87038,1238.99313 L2983.75,1239 L2976.25,1239 C2975.55964,1239 2975,1238.32843 2975,1237.5 C2975,1236.7203 2975.49574,1236.07955 2976.12962,1236.00687 L2976.25,1236 L2983.75,1236 Z" id="展开" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>
