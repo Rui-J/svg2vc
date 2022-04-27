@@ -1,11 +1,5 @@
 <template>
   <svg viewBox="0 0 32 32">
-    <defs>
-      <linearGradient id="risk-suicide-a" x1="50%" x2="50%" y1="0%" y2="100%">
-        <stop offset="0%" stop-color="#F02B8F" />
-        <stop offset="100%" stop-color="#F1AB57" />
-      </linearGradient>
-    </defs>
     <g fill="none" fill-rule="nonzero">
       <circle cx="16" cy="16" r="16" fill="url(#risk-suicide-a)" />
       <path

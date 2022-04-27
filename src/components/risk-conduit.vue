@@ -1,21 +1,5 @@
 <template>
   <svg viewBox="0 0 32 32">
-    <defs>
-      <linearGradient
-        id="risk-conduit-a"
-        x1="50%"
-        x2="50%"
-        y1=".128%"
-        y2="100%"
-      >
-        <stop offset=".043%" stop-color="#432BF0" />
-        <stop offset="100%" stop-color="#8B57F1" />
-      </linearGradient>
-      <linearGradient id="risk-conduit-b" x1="50%" x2="50%" y1="0%" y2="100%">
-        <stop offset="0%" stop-color="#563BF1" />
-        <stop offset="100%" stop-color="#6F46F1" />
-      </linearGradient>
-    </defs>
     <g fill="none" fill-rule="evenodd">
       <circle
         cx="16"

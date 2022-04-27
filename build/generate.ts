@@ -31,7 +31,7 @@ const formatCode = (code: string, parser: BuiltInParserName = 'typescript') =>
 
 const transformToVueComponent = async (file: string) => {
   const { filename, componentName } = getName(file)
-  const content = await svgo(
+  let content = await svgo(
     await readFile(file, 'utf-8'),
     filename,
     file.includes('dynamicFill')
@@ -39,7 +39,7 @@ const transformToVueComponent = async (file: string) => {
   const vue = formatCode(
     `
       <template>
-      ${content}
+      ${cleanupDefs(content)}
       </template>
       <script lang="ts">
         import { defineComponent } from 'vue'
@@ -51,6 +51,44 @@ const transformToVueComponent = async (file: string) => {
     'vue'
   )
   writeFile(path.resolve(pathComp, `${filename}.vue`), vue, 'utf-8')
+}
+// 分离defs到统一文件
+const formatDefs = () => {
+  const defsPath = path.resolve(pathComp, `icon-defs.vue`)
+  let defsContent = ''
+  function cleanupDefs(str: string) {
+    return str.replace(/<defs[^>]*>([\s\S]+?)<\/defs>/, ($1, $2) => {
+      if ($2) {
+        defsContent += $2
+      }
+      return ''
+    })
+  }
+
+  return {
+    initDefs: async () => {
+      try {
+        cleanupDefs(await readFile(defsPath, 'utf-8'))
+      } catch (error) {}
+    },
+    cleanupDefs: cleanupDefs,
+    generateDefs() {
+      const defsVue = formatCode(
+        `
+      <template>
+      <svg><defs>${defsContent}</defs></svg>
+      </template>
+      <script lang="ts">
+        import { defineComponent } from 'vue'
+        export default defineComponent({
+          name: "IconDefs",
+        })
+      </script>`,
+        'vue'
+      )
+      writeFile(path.resolve(pathComp, `icon-defs.vue`), defsVue, 'utf-8')
+    },
+  }
 }
 
 const generateCompEntry = async () => {
@@ -90,11 +128,17 @@ const generateSvgEntry = async () => {
   )
   await writeFile(path.resolve(pathSvgDone, 'index.ts'), code, 'utf-8')
 }
+
+const { initDefs, cleanupDefs, generateDefs } = formatDefs()
 ;(async () => {
   console.info(chalk.blue('generating vue components'))
   const files = await getWaitSvgFiles()
+  console.info(chalk.blue('init defs'))
+  await initDefs()
   console.info(chalk.blue('generating vue files'))
   await Promise.all(files.map((file) => transformToVueComponent(file)))
+  console.info(chalk.blue('generating defs file'))
+  generateDefs()
   console.info(chalk.blue('generating vue entry file'))
   generateCompEntry()
   console.info(chalk.blue('cut svg files'))
@@ -106,3 +150,5 @@ const generateSvgEntry = async () => {
 // 2.转换成.vue
 // 3.将转换完成的文件剪切到转换完成文件夹
 // 4.转换结束后根据结果文件夹中文件生成index文件
+
+// defs部分和组件分离，只需要引入一次

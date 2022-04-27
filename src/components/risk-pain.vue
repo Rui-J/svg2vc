@@ -1,11 +1,5 @@
 <template>
   <svg viewBox="0 0 32 32">
-    <defs>
-      <linearGradient id="risk-pain-a" x1="50%" x2="50%" y1="0%" y2="99.679%">
-        <stop offset="0%" stop-color="#F0A02B" />
-        <stop offset="100%" stop-color="#F1D157" />
-      </linearGradient>
-    </defs>
     <g fill="none" fill-rule="evenodd">
       <circle
         cx="16"
