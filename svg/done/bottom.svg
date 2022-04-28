@@ -1,1 +1,12 @@
-<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg class="icon" width="48px" height="48.00px" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path transform="translate(1024,0) rotate(90)" fill="#333333" d="M941.34 466.656a63.508 63.508 0 0 0-2.914-2.719L685.134 210.656c-24.882-24.881-65.599-24.881-90.482 0-24.885 24.883-24.885 65.602 0 90.485l146.861 146.855H127.996c-35.2 0-64 28.8-64 64s28.8 64 64 64h613.517l-146.86 146.855c-24.885 24.883-24.885 65.602 0 90.485 24.882 24.881 65.599 24.881 90.482 0l253.292-253.281a64.641 64.641 0 0 0 2.914-2.719c12.467-12.466 18.686-28.907 18.661-45.34 0.024-16.433-6.195-32.873-18.662-45.34z" /></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>下</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+      <path
+      transform="translate(-20,-16)"
+      fill-rule="evenodd"
+      d="M40.12 53.334 50.934 40.76c1.32-1.36 1.354-3.596.076-4.996a3.188 3.188 0 0 0-4.702-.08l-2.282 2.878v-16.46c0-1.806-1.626-3.288-3.692-3.424l-.314-.012c-2.212 0-4.006 1.54-4.006 3.436l-.002 16.466-2.394-2.926a3.182 3.182 0 0 0-4.482-.1l-.22.22a3.69 3.69 0 0 0 .116 4.996L40.12 53.334Z"
+      fill="#000"
+    />
+    </g>
+</svg>

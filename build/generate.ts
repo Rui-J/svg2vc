@@ -76,7 +76,7 @@ const formatDefs = () => {
       const defsVue = formatCode(
         `
       <template>
-      <svg><defs>${defsContent}</defs></svg>
+      <svg style="position: absolute;z-index: -1;"><defs>${defsContent}</defs></svg>
       </template>
       <script lang="ts">
         import { defineComponent } from 'vue'

@@ -18,9 +18,9 @@
     </div>
     <div class="tab-body">
       <div class="svg-list" v-show="active === 'component'">
-        <div class="svg-item" v-for="(item, key) in svgComs" :key="key">
-          <component class="svg-item-icon" :is="item"></component>
-          <p class="svg-item-name">{{ item.name }}</p>
+        <div class="svg-item" v-for="(item, key) in svgImgs" :key="key">
+          <component class="svg-item-icon" :is="svgComs[key]"></component>
+          <p class="svg-item-name">{{ svgComs[key].name }}</p>
         </div>
       </div>
       <div class="svg-list" v-show="active === 'img'">
@@ -35,6 +35,7 @@
       </div>
     </div>
   </div>
+  <svgComs.IconDefs></svgComs.IconDefs>
 </template>
 
 <script setup lang="ts">
