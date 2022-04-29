@@ -659,52 +659,6 @@
       </filter>
       <circle id="uncollapse-sea-a" cx="15" cy="15" r="15" />
       <filter
-        id="top-sea-b"
-        width="143.8%"
-        height="143.8%"
-        x="-21.9%"
-        y="-15.6%"
-        filterUnits="objectBoundingBox"
-      >
-        <feOffset dy="2" in="SourceAlpha" result="shadowOffsetOuter1" />
-        <feGaussianBlur
-          in="shadowOffsetOuter1"
-          result="shadowBlurOuter1"
-          stdDeviation="2"
-        />
-        <feColorMatrix
-          in="shadowBlurOuter1"
-          values="0 0 0 0 0 0 0 0 0 0.51372549 0 0 0 0 0.917647059 0 0 0 0.533368731 0"
-        />
-      </filter>
-      <filter
-        id="top-sea-d"
-        width="131.2%"
-        height="131.2%"
-        x="-15.6%"
-        y="-9.4%"
-        filterUnits="objectBoundingBox"
-      >
-        <feOffset dy="-2" in="SourceAlpha" result="shadowOffsetInner1" />
-        <feComposite
-          in="shadowOffsetInner1"
-          in2="SourceAlpha"
-          k2="-1"
-          k3="1"
-          operator="arithmetic"
-          result="shadowInnerInner1"
-        />
-        <feColorMatrix
-          in="shadowInnerInner1"
-          values="0 0 0 0 0.033599265 0 0 0 0 0.312779291 0 0 0 0 0.687375276 0 0 0 1 0"
-        />
-      </filter>
-      <linearGradient id="top-sea-c" x1="50%" x2="50%" y1="0%" y2="100%">
-        <stop offset="0%" stop-color="#79B3FF" />
-        <stop offset="100%" stop-color="#005EDE" />
-      </linearGradient>
-      <rect id="top-sea-a" width="32" height="32" x="0" y="0" rx="16" />
-      <filter
         id="bottom-sea-b"
         width="143.8%"
         height="143.8%"
