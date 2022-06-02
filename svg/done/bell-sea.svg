@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="42px" viewBox="0 0 42 42" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>消息提醒</title>
+    <defs>
+        <linearGradient x1="6.0446285%" y1="-3.28389361%" x2="94.370878%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#0662E0" offset="0%"></stop>
+            <stop stop-color="#0561E0" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-2" cx="15" cy="15" r="15"></circle>
+        <filter x="-36.7%" y="-30.0%" width="173.3%" height="173.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="2" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="3" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.0543489746   0 0 0 0 0.349513961   0 0 0 0 0.754921291  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74AFFE" offset="0%"></stop>
+            <stop stop-color="#015FDE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#74AFFE" offset="0%"></stop>
+            <stop stop-color="#015FDE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-604.000000, -174.000000)">
+            <g id="消息提醒" transform="translate(610.000000, 178.000000)">
+                <g id="椭圆形">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                    <use stroke="url(#linearGradient-1)" stroke-width="2" fill="#C6DEFF" fill-rule="evenodd" xlink:href="#path-2"></use>
+                </g>
+                <path d="M14.8148148,7 C15.0935442,7 15.3722589,7.24661041 15.4252146,7.51786886 L15.4341954,7.60889675 L15.4341954,8.5222508 C18.3008554,8.8189015 20.5794735,11.2110766 20.694441,14.0794241 L20.6989935,14.3068324 L20.6989935,17.5796903 L21.550644,19.5586182 C21.7674293,19.9138059 21.5120992,20.3353015 21.0994035,20.3899223 L21.0086747,20.3958534 L8.62095492,20.3958534 C8.1873843,20.3958534 7.88869705,19.998037 8.03964316,19.6355869 L8.0789856,19.5586182 L8.93063612,17.5796903 L8.93063612,14.3068324 C8.93063612,11.3403775 11.1357501,8.95201125 13.9703694,8.54984838 L14.1954343,8.5222508 L14.1954343,7.60889675 C14.1954343,7.3044573 14.5051155,7 14.8148148,7 Z M16.8888889,17.6666667 C16.561609,17.6666667 16.2962963,17.9319794 16.2962963,18.2592593 C16.2962963,18.5865391 16.561609,18.8518519 16.8888889,18.8518519 C17.2161687,18.8518519 17.4814815,18.5865391 17.4814815,18.2592593 C17.4814815,17.9319794 17.2161687,17.6666667 16.8888889,17.6666667 Z M16.8915698,12.4259258 C16.6461134,12.4246162 16.4410195,12.6003949 16.3974335,12.8334139 L16.3888961,12.923245 L16.372293,16.0197763 L16.3798666,16.1096938 C16.4209514,16.3431667 16.6241485,16.5211339 16.8696049,16.5224573 C17.1150613,16.5237669 17.3201552,16.3479881 17.3637412,16.1149692 L17.3722786,16.025138 L17.3888817,12.9286068 L17.381308,12.8386893 C17.3402233,12.6052164 17.1370261,12.4272492 16.8915698,12.4259258 Z" id="形状结合" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+                <path d="M14.8148148,21.7822065 C14.1954343,21.7822065 13.7308943,21.3255295 13.7308943,20.7166149 L12.4921151,20.7166149 C12.4921151,22.010545 13.4986243,23 14.8148148,23 C16.1310053,23 17.1375145,22.010545 17.1375145,20.7166149 L15.8987353,20.7166149 C15.8987353,21.3255295 15.4341954,21.7822065 14.8148148,21.7822065 L14.8148148,21.7822065 Z" id="路径" fill="url(#linearGradient-5)" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

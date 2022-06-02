@@ -1,5 +1,5 @@
 <template>
-  <svg style="position: absolute; z-index: -1">
+  <svg style="position: absolute; width: 0; height: 0">
     <defs>
       <linearGradient
         id="add-sea-c"
@@ -750,6 +750,56 @@
         <stop offset="100%" stop-color="#005EDE" />
       </linearGradient>
       <rect id="top-sea-a" width="32" height="32" x="0" y="0" rx="16" />
+      <linearGradient
+        id="bell-sea-c"
+        x1="6.045%"
+        x2="94.371%"
+        y1="-3.284%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#0662E0" />
+        <stop offset="100%" stop-color="#0561E0" />
+      </linearGradient>
+      <linearGradient id="bell-sea-d" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#74AFFE" />
+        <stop offset="100%" stop-color="#015FDE" />
+      </linearGradient>
+      <linearGradient id="bell-sea-e" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#74AFFE" />
+        <stop offset="100%" stop-color="#015FDE" />
+      </linearGradient>
+      <filter
+        id="bell-sea-b"
+        width="173.3%"
+        height="173.3%"
+        x="-36.7%"
+        y="-30%"
+        filterUnits="objectBoundingBox"
+      >
+        <feMorphology
+          in="SourceAlpha"
+          operator="dilate"
+          radius="1"
+          result="shadowSpreadOuter1"
+        />
+        <feOffset dy="2" in="shadowSpreadOuter1" result="shadowOffsetOuter1" />
+        <feGaussianBlur
+          in="shadowOffsetOuter1"
+          result="shadowBlurOuter1"
+          stdDeviation="3"
+        />
+        <feComposite
+          in="shadowBlurOuter1"
+          in2="SourceAlpha"
+          operator="out"
+          result="shadowBlurOuter1"
+        />
+        <feColorMatrix
+          in="shadowBlurOuter1"
+          values="0 0 0 0 0.0543489746 0 0 0 0 0.349513961 0 0 0 0 0.754921291 0 0 0 1 0"
+        />
+      </filter>
+      <circle id="bell-sea-a" cx="15" cy="15" r="15" />
     </defs>
   </svg>
 </template>
