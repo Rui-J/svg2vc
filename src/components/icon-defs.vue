@@ -800,6 +800,210 @@
         />
       </filter>
       <circle id="bell-sea-a" cx="15" cy="15" r="15" />
+      <linearGradient
+        id="risk-conduit-tcm-a"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient
+        id="risk-conduit-tcm-b"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient
+        id="risk-conduit-tcm-c"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-adl-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-adl-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient id="risk-adl-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-dvt-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-dvt-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient id="risk-dvt-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-burns-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-burns-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient id="risk-burns-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient
+        id="risk-critical-tcm-a"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient
+        id="risk-critical-tcm-b"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient
+        id="risk-critical-tcm-c"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-lost-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-lost-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-lost-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient
+        id="risk-aspiration-tcm-a"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient
+        id="risk-aspiration-tcm-b"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient
+        id="risk-aspiration-tcm-c"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-fall-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-fall-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient id="risk-fall-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-yc-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-yc-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient id="risk-yc-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient
+        id="risk-suicide-tcm-a"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient
+        id="risk-suicide-tcm-b"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient
+        id="risk-suicide-tcm-c"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
+      <linearGradient id="risk-pain-tcm-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFEECA" />
+        <stop offset="100%" stop-color="#F9C88B" />
+      </linearGradient>
+      <linearGradient id="risk-pain-tcm-b" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFF8C7" />
+        <stop offset="100%" stop-color="#F6CE90" />
+      </linearGradient>
+      <linearGradient id="risk-pain-tcm-c" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#8B7768" />
+        <stop offset="100%" stop-color="#5A473D" />
+      </linearGradient>
     </defs>
   </svg>
 </template>
