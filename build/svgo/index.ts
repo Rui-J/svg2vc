@@ -46,6 +46,7 @@ export const svgo = async (
 ) => {
   let _plugins = [...plugins]
   //简化id 添加前缀做隔离
+  //单个icon多次使用 defs中的id无法隔离？
   const cleanupIDsPlugins: Plugin = {
     name: 'cleanupIDs',
     params: {
@@ -54,6 +55,7 @@ export const svgo = async (
   }
   if (dynamicFill) {
     _plugins.push(
+      // 修改Fill
       dynamicFillPlugin,
       // 清掉 未使用的defs
       cleanupIDsPlugins,
