@@ -1004,6 +1004,26 @@
         <stop offset="0%" stop-color="#8B7768" />
         <stop offset="100%" stop-color="#5A473D" />
       </linearGradient>
+      <linearGradient
+        id="table-doc-status-tcm-a"
+        x1="50%"
+        x2="50%"
+        y1="7.952%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFDA61" />
+        <stop offset="100%" stop-color="#FF9B2B" />
+      </linearGradient>
+      <linearGradient
+        id="table-doc-status-tcm-b"
+        x1="50%"
+        x2="50%"
+        y1="7.952%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#FFDA61" />
+        <stop offset="100%" stop-color="#FF9B2B" />
+      </linearGradient>
     </defs>
   </svg>
 </template>
