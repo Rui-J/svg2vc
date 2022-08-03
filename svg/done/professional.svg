@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="66px" height="97px" viewBox="0 0 66 97" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>职称</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#1EAB91" offset="0%"></stop>
+            <stop stop-color="#0D7350" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="6.98674164%" y1="37.5899452%" x2="70.6831233%" y2="58.5730198%" id="linearGradient-2">
+            <stop stop-color="#58FFD0" offset="0%"></stop>
+            <stop stop-color="#1CFD99" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="6.98674164%" y1="37.5084764%" x2="70.6831233%" y2="58.6292994%" id="linearGradient-3">
+            <stop stop-color="#58FFD0" offset="0%"></stop>
+            <stop stop-color="#1CFD99" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="39.9292579%" y1="0%" x2="54.8425627%" y2="84.5406201%" id="linearGradient-4">
+            <stop stop-color="#58FFD0" offset="0%"></stop>
+            <stop stop-color="#1CFD99" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="39.2466854%" y1="0%" x2="55.1707808%" y2="84.5406201%" id="linearGradient-5">
+            <stop stop-color="#58FFD0" offset="0%"></stop>
+            <stop stop-color="#1CFD99" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-6" cx="28" cy="29" r="14"></circle>
+        <filter x="-76.8%" y="-76.8%" width="253.6%" height="253.6%" filterUnits="objectBoundingBox" id="filter-7">
+            <feGaussianBlur stdDeviation="20" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="1" dy="3" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.345098039   0 0 0 0 1   0 0 0 0 0.81491658  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="16.7225752%" y1="56.7174483%" x2="72.7026542%" y2="64.2099774%" id="linearGradient-8">
+            <stop stop-color="#5FFDF2" offset="0%"></stop>
+            <stop stop-color="#8CFAEC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="0%" id="linearGradient-9">
+            <stop stop-color="#0EEB97" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#0EEB97" offset="50.8226599%"></stop>
+            <stop stop-color="#0EEB97" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="护理管理可视化交互系统-护士管理" transform="translate(-730.000000, -337.000000)">
+            <g id="编组-26备份" transform="translate(706.000000, 106.000000)">
+                <g id="编组-25备份" transform="translate(24.000000, 191.000000)">
+                    <g id="职称" transform="translate(0.000000, 40.000000)">
+                        <rect id="矩形" fill="url(#linearGradient-1)" opacity="0.360542" x="0" y="0" width="66" height="97"></rect>
+                        <g id="医院" transform="translate(5.000000, 0.000000)">
+                            <path d="M49.3703753,48.111622 C49.3814005,37.4699446 40.7233757,28.8521069 30.0321252,28.863132 C19.3408748,28.8741782 10.6649576,37.5099084 10.6539219,48.1515858" id="椭圆形" stroke="url(#linearGradient-2)" opacity="0.802546961" stroke-linecap="round" transform="translate(30.012149, 38.507359) scale(1, -1) rotate(12.000000) translate(-30.012149, -38.507359) "></path>
+                            <path d="M41.1300219,29.5683052 C41.1534713,18.9154075 32.5146446,10.2985758 21.8346145,10.3220251 C11.1545845,10.3455703 2.47766118,19.0004985 2.45416394,29.6533963" id="椭圆形" stroke="url(#linearGradient-3)" opacity="0.802546961" stroke-linecap="round" transform="translate(21.792093, 19.987711) scale(-1, 1) rotate(40.000000) translate(-21.792093, -19.987711) "></path>
+                            <path d="M12,45 C20.2842712,45 27,38.0604136 27,29.5 C27,20.9395864 20.2842712,14 12,14" id="椭圆形" stroke="url(#linearGradient-4)" opacity="0.3" stroke-linecap="round" transform="translate(19.500000, 29.500000) scale(-1, -1) translate(-19.500000, -29.500000) "></path>
+                            <path d="M28,46 C37.3888407,46 45,38.3888407 45,29 C45,19.6111593 37.3888407,12 28,12" id="椭圆形" stroke="url(#linearGradient-5)" opacity="0.802546961" stroke-linecap="round"></path>
+                            <g id="椭圆形" opacity="0.499322869" fill="black" fill-opacity="1">
+                                <use filter="url(#filter-7)" xlink:href="#path-6"></use>
+                            </g>
+                        </g>
+                        <g id="护士" transform="translate(25.000000, 20.000000)" fill="url(#linearGradient-8)">
+                            <path d="M8.16699587,3.77777778 C10.7048094,3.8532854 12.2563066,5.44371704 12.3361326,5.70754953 C12.9547978,7.7522976 13.5118738,9.63287016 12.7235004,10.7011724 C12.1025756,11.5425698 11.486885,12.3711234 10.7713628,12.6214689 C11.2470624,12.603878 11.8393967,12.5981185 12.5486543,12.6047045 C14.0651813,12.6187891 15.3503789,13.7247427 15.5903952,15.2222222 L15.8349812,16.7482132 C15.9126743,17.2329461 15.5827033,17.6888824 15.0979704,17.7665755 C15.0514494,17.7740319 15.0044093,17.7777778 14.9572946,17.7777778 L1.04309695,17.7777778 C0.552177169,17.7777778 0.154208057,17.3798087 0.154208057,16.8888889 C0.154208057,16.8416642 0.157971465,16.7945146 0.165462542,16.7478878 L0.410576589,15.2222222 C0.64716808,13.7496037 1.91797742,12.6666667 3.40948031,12.6666667 L5.41733285,12.6684354 C5.22971934,12.6035516 5.04891325,12.5182005 4.85450976,12.4446475 C3.15861196,11.8030004 2.87054453,9.9661496 3.23648033,8.00132951 C3.41318316,7.05255851 3.63341829,6.21406451 3.77777778,5.70754953 C4.01563662,5.46867544 5.62918236,3.70227016 8.16699587,3.77777778 Z M9.13265056,4.87871278 C6.21961904,6.98699758 5.56648349,6.01534631 5.20280144,6.52005233 C5.21195698,9.24803438 5.72774918,10.0196424 6.69999902,10.8388539 C6.95783372,11.6842313 6.61792394,12.4351462 6.31846937,12.6776387 L6.31370991,12.6666667 C7.18440229,14.3122696 7.78353602,15.135071 8.11111111,15.135071 C8.74998724,15.135071 9.69224884,13.2260278 10.0549132,12.6666667 C9.65772053,12.3184965 9.39259816,11.8747516 9.5963904,10.8388539 C10.3458855,10.2580755 10.4064832,10.2112534 10.7371883,9.26665433 C11.0678934,8.32205524 11.0550217,6.52005233 11.0550217,6.52005233 C11.0550217,6.52005233 9.45694324,5.71625849 9.13265056,4.87871278 Z M12.2403382,1.57672804 L12.2441377,1.57983768 L12.2441377,5.20622356 C12.2912262,5.26653729 10.7648922,3.44507593 7.99578104,3.4953882 C5.39719765,3.54214516 3.9136316,5.09209829 3.82054934,5.2281828 L3.82010848,5.22845073 L3.82031138,1.60946631 C7.88687917,-1.90676492 12.0963915,1.45960119 12.2403382,1.57672804 Z M8.3496286,0.773883509 L7.74105749,0.773883509 L7.74105749,1.52942916 L6.99214778,1.52942916 L6.99214778,2.13075538 L7.74105749,2.13075538 L7.74105749,2.88630102 L8.3496286,2.88630102 L8.3496286,2.13075538 L9.13001611,2.13075538 L9.13001611,1.52942916 L8.3496286,1.52942916 L8.3496286,0.773883509 Z" id="形状结合"></path>
+                        </g>
+                        <rect id="矩形" fill="url(#linearGradient-9)" x="0" y="0" width="66" height="2"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="44px" height="29px" viewBox="0 0 44 29" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>能级-箭头</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="54.5374834%" id="linearGradient-1">
+            <stop stop-color="#2186CB" offset="0%"></stop>
+            <stop stop-color="#7CE1F3" stop-opacity="0.0869038188" offset="56.8138852%"></stop>
+            <stop stop-color="#90F6FC" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="护理管理可视化交互系统-护士管理" transform="translate(-800.000000, -240.000000)" fill="url(#linearGradient-1)">
+            <g id="编组-26备份" transform="translate(706.000000, 106.000000)">
+                <g id="编组-25" transform="translate(24.000000, 56.000000)">
+                    <path d="M70,81.1700616 C82.6715385,87.202703 92.6888664,88.8790459 100.051984,86.1990904 C100.154873,84.4402264 100.161942,82.7071962 100.07319,81 L114.498688,89.2963346 L100.924791,99.5748572 L100.870708,94.2565136 C88.5259831,96.5928642 78.6737282,97.7610395 71.3139435,97.7610395 C71.289439,96.0707899 70.8514579,90.5404639 70,81.1700616 Z" id="能级-箭头" transform="translate(92.249344, 90.287429) scale(1, -1) rotate(20.000000) translate(-92.249344, -90.287429) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

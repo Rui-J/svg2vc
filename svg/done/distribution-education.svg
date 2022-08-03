@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="44px" viewBox="0 0 40 44" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>学历</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="7.09339994%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#041458" offset="0%"></stop>
+            <stop stop-color="#14329C" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="32.6989619%" y1="0%" x2="67.3010381%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#14329C" offset="0%"></stop>
+            <stop stop-color="#041458" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="32.6989619%" y1="0%" x2="67.3010381%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#041458" offset="0%"></stop>
+            <stop stop-color="#14329C" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#1075C3" offset="0%"></stop>
+            <stop stop-color="#98FFFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="护理管理可视化交互系统-护士管理" transform="translate(-316.000000, -756.000000)">
+            <g id="编组-4备份-3" transform="translate(24.000000, 654.000000)">
+                <g id="编组-19" transform="translate(25.000000, 64.000000)">
+                    <g id="编组-16" transform="translate(267.000000, 36.000000)">
+                        <g id="学历" transform="translate(0.000000, 2.000000)">
+                            <g id="编组-15" opacity="0.513235294">
+                                <polygon id="路径-19" fill="url(#linearGradient-1)" points="0 10.1313758 20.1417474 0 40 10.1313758 20.0296394 20"></polygon>
+                                <polygon id="路径-18" fill="url(#linearGradient-2)" points="0 10 20 20.1194588 20 44 0 34.7898676"></polygon>
+                                <polygon id="路径-18" fill="url(#linearGradient-3)" transform="translate(30.000000, 27.000000) scale(-1, 1) translate(-30.000000, -27.000000) " points="20 10 40 20.1194588 40 44 20 34.7898676"></polygon>
+                            </g>
+                            <g transform="translate(8.000000, 12.000000)" fill="url(#linearGradient-4)" fill-rule="nonzero" id="形状">
+                                <path d="M11.7899105,14.597291 C11.9237453,14.6586854 12.0793671,14.6586854 12.2132019,14.597291 L19.4340552,11.2205978 L19.4340552,16.0584782 C19.4340552,16.2457312 19.3282324,16.4145658 19.1601608,16.4974483 L12.2225392,19.944745 C12.0824796,20.0153486 11.9175204,20.0153486 11.7805732,19.944745 L2.99727662,16.500518 C2.82920503,16.4176355 2.72338218,16.2488009 2.72338218,16.0615479 L2.72338218,11.2205978 L11.7899105,14.597291 Z M22.5060303,5.7012394 L22.5060303,19.0882929 C22.5060303,19.5917271 22.0920763,20 21.5816366,20 C21.071197,20 20.6572429,19.5917271 20.6572429,19.0882929 L20.6572429,6.07574537 L19.4309428,6.3581597 L19.4309428,9.71643452 L12.0015562,13.1913587 L2.72338218,9.71643452 L2.72338218,6.24764974 L0.317468551,5.48328921 C0.127609908,5.4096159 0,5.22850236 0,5.02590077 C0,4.82329918 0.124497471,4.64218564 0.317468551,4.56851234 L11.8179224,0.0345343617 C11.936195,-0.0115114539 12.0669174,-0.0115114539 12.1820776,0.0345343617 L23.6856439,4.56851234 C23.8755025,4.64218564 24,4.82329918 24,5.02590077 C24,5.22850236 23.8755025,5.4096159 23.6856439,5.48328921 L22.5060303,5.7012394 Z"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

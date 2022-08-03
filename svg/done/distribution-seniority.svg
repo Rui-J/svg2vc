@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="44px" viewBox="0 0 40 44" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>年资</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="7.09339994%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#041458" offset="0%"></stop>
+            <stop stop-color="#14329C" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="32.6989619%" y1="0%" x2="67.3010381%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#14329C" offset="0%"></stop>
+            <stop stop-color="#041458" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="32.6989619%" y1="0%" x2="67.3010381%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#041458" offset="0%"></stop>
+            <stop stop-color="#14329C" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#1075C3" offset="0%"></stop>
+            <stop stop-color="#98FFFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="护理管理可视化交互系统-护士管理" transform="translate(-316.000000, -926.000000)">
+            <g id="编组-4备份-3" transform="translate(24.000000, 654.000000)">
+                <g id="编组-19" transform="translate(25.000000, 64.000000)">
+                    <g id="编组-16备份-5" transform="translate(267.000000, 206.000000)">
+                        <g id="年资" transform="translate(0.000000, 2.000000)">
+                            <g id="编组-15" opacity="0.513235294">
+                                <polygon id="路径-19" fill="url(#linearGradient-1)" points="0 10.1313758 20.1417474 0 40 10.1313758 20.0296394 20"></polygon>
+                                <polygon id="路径-18" fill="url(#linearGradient-2)" points="0 10 20 20.1194588 20 44 0 34.7898676"></polygon>
+                                <polygon id="路径-18" fill="url(#linearGradient-3)" transform="translate(30.000000, 27.000000) scale(-1, 1) translate(-30.000000, -27.000000) " points="20 10 40 20.1194588 40 44 20 34.7898676"></polygon>
+                            </g>
+                            <g transform="translate(9.000000, 11.000000)" fill="url(#linearGradient-4)" fill-rule="nonzero" id="工作年限">
+                                <g>
+                                    <g id="总耗时时长">
+                                        <path d="M11,0 C4.92547093,0 0,4.92540981 0,10.9998635 C0,17.0743172 4.92547093,22 11,22 C17.0745291,22 22,17.0745902 22,10.9998635 C22,4.92513681 17.0769861,0 11,0 Z M17.6696697,17.6713614 C14.2414191,21.0934524 8.77498965,21.3529904 5.0379319,18.2710976 C1.30087416,15.1892049 0.514912136,9.77341787 3.22174345,5.75638374 C5.92857476,1.73934961 11.2432784,0.434322586 15.5028756,2.74074818 C19.7624729,5.04717377 21.5744103,10.2110322 19.6898717,14.6733096 C19.2169976,15.7940655 18.5308863,16.8122791 17.6696697,17.6713614 Z" id="形状"></path>
+                                        <path d="M11,2.86956522 C6.5074417,2.86956522 2.86956522,6.50853744 2.86956522,11 C2.86956522,15.4914626 6.50853744,19.1304348 11,19.1304348 C15.4914626,19.1304348 19.1304348,15.4909147 19.1304348,11.0002739 C19.1304348,6.50963319 15.4914626,2.86956522 11,2.86956522 Z M15.0898717,11.1972343 L10.2288688,11.1972343 C9.78002506,11.1967813 9.41627832,10.8330345 9.41582533,10.3841908 L9.41582533,5.52565335 C9.41582533,5.07662183 9.77983729,4.71260987 10.2288688,4.71260987 C10.6779003,4.71260987 11.0419123,5.07662183 11.0419123,5.52565335 L11.0419123,9.57114731 L15.0901456,9.57114731 C15.5391771,9.57114731 15.9031891,9.93515927 15.9031891,10.3841908 C15.9031891,10.8332223 15.5391771,11.1972343 15.0901456,11.1972343 L15.0898717,11.1972343 Z" id="形状"></path>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

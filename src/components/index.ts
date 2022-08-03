@@ -1,2 +1,8 @@
 export { default as ArrowRight2 } from './arrow-right-2.vue'
+export { default as DistributionEducation } from './distribution-education.vue'
+export { default as DistributionSeniority } from './distribution-seniority.vue'
+export { default as Education } from './education.vue'
+export { default as Energy } from './energy.vue'
 export { default as IconDefs } from './icon-defs.vue'
+export { default as Professional } from './professional.vue'
+export { default as Upgrade } from './upgrade.vue'

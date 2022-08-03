@@ -1,1 +1,7 @@
 export { default as ArrowRight2 } from './arrow-right-2.svg'
+export { default as DistributionEducation } from './distribution-education.svg'
+export { default as DistributionSeniority } from './distribution-seniority.svg'
+export { default as Education } from './education.svg'
+export { default as Energy } from './energy.svg'
+export { default as Professional } from './professional.svg'
+export { default as Upgrade } from './upgrade.svg'
