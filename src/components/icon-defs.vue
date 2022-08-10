@@ -361,6 +361,32 @@
         <stop offset="0%" stop-color="#1075C3" />
         <stop offset="100%" stop-color="#98FFFF" />
       </linearGradient>
+      <linearGradient
+        id="leave-maternity-a"
+        x1="50%"
+        x2="50%"
+        y1="0%"
+        y2="100%"
+      >
+        <stop offset="0%" stop-color="#1075C3" />
+        <stop offset="100%" stop-color="#98FFFF" />
+      </linearGradient>
+      <linearGradient id="leave-annual-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#1075C3" />
+        <stop offset="100%" stop-color="#98FFFF" />
+      </linearGradient>
+      <linearGradient id="leave-personal-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#1075C3" />
+        <stop offset="100%" stop-color="#98FFFF" />
+      </linearGradient>
+      <linearGradient id="leave-marriage-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#1075C3" />
+        <stop offset="100%" stop-color="#98FFFF" />
+      </linearGradient>
+      <linearGradient id="leave-sick-a" x1="50%" x2="50%" y1="0%" y2="100%">
+        <stop offset="0%" stop-color="#1075C3" />
+        <stop offset="100%" stop-color="#98FFFF" />
+      </linearGradient>
     </defs>
   </svg>
 </template>
