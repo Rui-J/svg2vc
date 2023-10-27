@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="13px" height="13px" viewBox="0 0 13 13" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>执行中</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="执行中" transform="translate(0.776188, 0.300000)" stroke="#1E3C72">
+            <path d="M6,0 C2.688,0 0,2.688 0,6 C0,9.312 2.688,12 6,12 C9.312,12 12,9.312 12,6 C12,2.688 9.312,0 6,0 Z M6,11.04 C3.216,11.04 0.96,8.784 0.96,6 C0.96,3.216 3.216,0.96 6,0.96 C8.784,0.96 11.04,3.216 11.04,6 C11.04,8.784 8.784,11.04 6,11.04 L6,11.04 Z" id="形状" stroke-width="0.2" fill="#1E3C72" fill-rule="nonzero"></path>
+            <path d="M6.62708137,5.18300763 L8.02754552,7.55139532 L5.55102269,7.72636167 L6.62708137,5.18300763 Z" id="三角形" transform="translate(6.731764, 6.000000) rotate(-270.000000) translate(-6.731764, -6.000000) "></path>
+        </g>
+    </g>
+</svg>
