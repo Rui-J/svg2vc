@@ -41,7 +41,7 @@ const transformToVueComponent = async (file: string) => {
       <template>
       ${cleanupDefs(content)}
       </template>
-      <script lang="ts">
+      <script >
         import { defineComponent } from 'vue'
         export default defineComponent({
           name: "${componentName}",
@@ -78,7 +78,7 @@ const formatDefs = () => {
       <template>
       <svg style="position: absolute; width: 0; height: 0"><defs>${defsContent}</defs></svg>
       </template>
-      <script lang="ts">
+      <script >
         import { defineComponent } from 'vue'
         export default defineComponent({
           name: "IconDefs",
@@ -101,7 +101,7 @@ const generateCompEntry = async () => {
       })
       .join('\n')
   )
-  await writeFile(path.resolve(pathComp, 'index.ts'), code, 'utf-8')
+  await writeFile(path.resolve(pathComp, 'index.js'), code, 'utf-8')
 }
 
 const cutSvg = async (files: string[]) => {
@@ -126,7 +126,7 @@ const generateSvgEntry = async () => {
       })
       .join('\n')
   )
-  await writeFile(path.resolve(pathSvgDone, 'index.ts'), code, 'utf-8')
+  await writeFile(path.resolve(pathSvgDone, 'index.js'), code, 'utf-8')
 }
 
 const { initDefs, cleanupDefs, generateDefs } = formatDefs()
